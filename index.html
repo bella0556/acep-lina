@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acep & Lina | Undangan Pernikahan</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,serif;background:#fdf8f0;color:#4a3b32;text-align:center}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),url('https://images.unsplash.com/photo-1519741497674-611481863552?w=900') center/cover}
+.hero p,.hero h1{color:white;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.hero p{letter-spacing:3px;font-size:13px}
+.hero h1{font-size:52px;margin:15px 0;line-height:1.1}
+.hero h1 span{font-style:italic;font-weight:normal}
+.btn{background:#c9a86a;color:white;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;margin-top:25px}
+section{padding:50px 20px;max-width:600px;margin:auto}
+h2{font-size:28px;margin-bottom:15px;color:#8a6d4b}
+.card{background:white;padding:25px;border-radius:20px;box-shadow:0 5px 20px rgba(0,0,0,.08);margin:15px 0}
+.date{font-size:22px;font-weight:bold}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px;font-size:16px}
+button{background:#8a6d4b;color:white;border:none;padding:14px;border-radius:30px;width:100%;font-size:16px;font-weight:bold}
+footer{padding:30px;font-size:13px;color:#999}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<p>UNDANGAN PERNIKAHAN</p>
+<h1>Acep<br><span>&</span><br>Lina</h1>
+<p>MINGGU, 14 JUNI 2026<br>PALABUHANRATU, SUKABUMI</p>
+<a class="btn" href="#acara">Lihat Undangan ↓</a>
+</div>
+
+<section id="acara">
+<p>Kepada Yth.</p>
+<h2>Bapak / Ibu / Saudara/i</h2>
+<p>Dengan memohon rahmat Allah SWT, kami bermaksud menyempurnakan separuh agama kami dalam ikatan suci pernikahan.</p>
+<div class="card">
+<h2>Acep</h2>
+<p>Putra dari Bapak & Ibu Acep</p>
+</div>
+<div style="font-size:30px">❤️</div>
+<div class="card">
+<h2>Lina</h2>
+<p>Putri dari Bapak & Ibu Lina</p>
+</div>
+</section>
+
+<section>
+<h2>Save The Date</h2>
+<div class="card">
+<p class="date">Minggu, 14 Juni 2026</p>
+<p>Akad Nikah : 09.00 WIB<br>Resepsi : 11.00 - Selesai</p>
+<p style="margin-top:10px">📍 Palabuhanratu, Kab. Sukabumi<br>Jawa Barat</p>
+<a class="btn" href="https://maps.google.com/?q=Palabuhanratu+Sukabumi" target="_blank">Lihat Lokasi</a>
+</div>
+</section>
+
+<section>
+<h2>Konfirmasi Kehadiran</h2>
+<div class="card">
+<form onsubmit="alert('Terima kasih! Konfirmasi kamu sudah terkirim.');return false;">
+<input placeholder="Nama Kamu" required>
+<select><option>Hadir</option><option>Berhalangan</option></select>
+<input type="number" placeholder="Jumlah Tamu">
+<button type="submit">Kirim Konfirmasi</button>
+</form>
+</div>
+<p style="margin-top:20px">Merupakan suatu kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir. Atas kehadiran serta doa restunya kami mengucapkan terima kasih.</p>
+<p style="margin-top:20px;font-size:22px">Kami yang berbahagia,<br><b>Acep & Lina</b></p>
+</section>
+
+<footer>Undangan Digital by Acep & Lina • 2026</footer>
+</body>
+</html>
